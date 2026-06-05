@@ -1,0 +1,1189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body, html {
+  font-family:  Georgia, 'Times New Roman', Times, serif;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+/*HOME GORA*/
+.logo img {
+    height: 70px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-text {
+  text-shadow: 0 0 8px rgba(243, 214, 175, 0.6);
+}
+
+#img1 {
+    width: auto;
+    height: auto;
+}
+.homegora {
+    background-color: #E6D2B3;
+    background-image: linear-gradient(to bottom, rgba(13, 30, 45, 0.85), rgba(13, 30, 45, 0.7)), url(tlostronylepsze.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100%;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+  background: transparent;
+  color: #EEEEEE;
+}
+
+.logo-text a {
+  color: #E6D2B3;
+  text-decoration: none;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.nav-links {
+  list-style-type: none;
+  display: flex;
+  gap: 1.5em;
+  font-weight: bold;
+  align-items: center;
+  margin-top: 20px;
+}
+.nav-links li a {
+  color: #E6D2B3;
+  text-decoration: none;
+  font-size: 1.5em;
+  transition: all 0.3s ease;
+}
+.nav-links li a:hover {
+  color: #FFFFFF;
+}
+.nav-links li button {
+  color: #0D1E2D;
+  background-color: #E6D2B3;
+  border-radius: 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  padding: 0.7em 1.5em;
+  border: 2px solid #E6D2B3;
+  cursor: pointer;
+  margin: 0;
+}
+.nav-links li button:hover {
+  background-color: transparent;
+  color: #E6D2B3;
+  border: 2px solid #E6D2B3;
+}
+
+.hero {
+  margin-top: 150px;
+  padding: 0 20px;
+}
+.hero-text {
+  text-align: center;
+}
+.hero-text h1 {
+  color: #E6D2B3;
+  font-size: 3.5em;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero-text p {
+  color: #F4F1EA;
+  font-size: 1.3em;
+  margin-top: 20px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+button {
+  transition: all 0.3s ease;
+  border: none;
+}
+.btn {
+  color: #0D1E2D;
+  background-color: #E6D2B3;
+  border-radius: 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  padding: 1em 2.5em;
+  margin-top: 40px;
+  border: 2px solid #E6D2B3;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: transparent;
+  color: #E6D2B3;
+  border: 2px solid #E6D2B3;
+}
+
+/*MOBILE ITP*/
+.hamburger {
+  display: none;
+  font-size: 2em;
+  cursor: pointer;
+  color: #E6D2B3;
+}
+.mobile-menu {
+  display: none;
+}
+
+
+
+.ourservices {
+  background-color: #F4F1EA;
+  padding: 80px 20px;
+  text-align: center;
+}
+.ourservices h1 {
+  color: #0D1E2D;   
+  font-size: 3em;
+  margin-bottom: 60px;       
+  padding: 0;    
+  font-weight: 700;
+  position: relative; 
+}
+
+
+.ourservices h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #E6D2B3; /* Kremowy akcent z logo */
+  margin: 15px auto 0;       /* Wyśrodkowanie kreski */
+}
+
+/* --- KONTENER KART --- */
+.services {
+  display: flex;
+  justify-content: center;   /* Wyśrodkowanie kart na stronie */
+  gap: 30px;                 /* Odstępy między kartami */
+  max-width: 1200px;         /* Żeby nie rozjechały się za szeroko na dużych ekranach */
+  margin: 0 auto;            /* Wyśrodkowanie kontenera */
+  flex-wrap: wrap;           /* Pozwala kartom spaść niżej na mniejszych ekranach */
+}
+
+/* --- POJEDYNCZA KARTA USŁUGI --- */
+/* Łączymy klasy, bo mają wyglądać tak samo */
+.bservice, .iservice, .aservice {
+  background-color: #ffffff; /* Białe tło karty - super kontrast do #F4F1EA */
+  flex: 1;                   /* Karty zajmują równą szerokość */
+  min-width: 300px;          /* Minimalna szerokość karty */
+  padding: 40px 30px;        /* Wewnętrzny odstęp */
+  border-radius: 15px;       /* Zaokrąglone rogi */
+  box-shadow: 0 10px 30px rgba(13, 30, 45, 0.1); /* Delikatny cień w kolorze granatu */
+  transition: transform 0.3s ease; /* Płynne unoszenie */
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Rozpycha treść, przycisk ląduje na dole */
+}
+
+.bservice:hover, .iservice:hover, .aservice:hover {
+  transform: translateY(-10px);
+}
+
+.services h2 {
+  color: #0D1E2D;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.services p {
+  color: #444; /* Ciemnoszary tekst jest czytelniejszy niż czarny */
+  line-height: 1.6; /* Większy odstęp między liniami tekstu */
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+
+.services a {
+  display: inline-block;
+  text-decoration: none;
+  color: #0D1E2D;
+  border: 2px solid #0D1E2D;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+  align-self: center;
+}
+
+.services a:hover {
+  background-color: #0D1E2D;
+  color: #E6D2B3;
+}
+
+
+/*ABOUT US*/
+.homegora-inna {
+  background-color:#0D1E2D;
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+
+.about-image {
+    flex: 1;
+    height: 600px;
+    padding: 20px;
+}
+
+.about-image img {
+    border: 1px solid #E6D2B3;
+    border-radius: 40px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content {
+    flex: 1;
+    padding: 60px 80px; 
+    color: #0D1E2D;
+}
+
+.about-content h2 {
+    font-size: 3em;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.about-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+
+.btn-secondary {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 35px;
+    background-color: #0D1E2D;
+    color: #E6D2B3;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    border: 2px solid #0D1E2D;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: transparent;
+    color: #0D1E2D;
+}
+
+
+/*CONTACT US (KONTAKT SEKCJA)*/
+
+
+.contact-section {
+    background-color: #F4F1EA;
+    padding: 100px 20px;
+}
+
+.contact-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 150px;
+}
+
+.contact-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.contact-text h2 {
+    font-size: 3.5em;
+    color: #0D1E2D;
+    margin-bottom: 20px;
+}
+
+.contact-text p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #555;
+}
+
+.contact-form-wrapper {
+    flex: 1.5;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #0D1E2D;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #EAE6DE; 
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row input {
+    width: 50%;
+}
+
+.btn-submit {
+    background-color: #0D1E2D;
+    color: #E6D2B3;
+    padding: 15px 40px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1a3c5a;
+    transform: translateY(-2px);
+}
+#message {
+  width: 100%;
+  box-sizing: border-box;
+  resize: none;
+}
+
+
+
+
+/*FOOTER*/
+footer {
+    background-color: #0D1E2D;
+    color: #E6D2B3;           
+    padding: 60px 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+}
+.footer-brand h3 {
+  text-shadow: 0 0 8px rgba(243, 214, 175, 0.6);
+}
+
+.footer-brand h3, .footer-location h3, .footer-contact h3 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #E6D2B3;
+}
+.footer-brand h3 a {
+  text-decoration: none;
+  color: inherit;
+}
+.footer-brand a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+    font-size: 1em;
+    color:#FFFFFF; 
+}
+
+.footer-contact a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-contact h3 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-contact a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.made-by {
+    display: block;
+    margin-top: 20px;
+    font-size: 0.8em;
+    opacity: 0.6;
+}
+
+
+
+
+
+/*CONTACT PAGE*/
+
+
+.contact-section-contact {
+  background-color: #F4F1EA;
+  padding: 120px 20px;
+}
+
+.contact-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  gap: 120px;
+  align-items: stretch;
+}
+
+.contact-left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.contact-text-contact h2 {
+  font-size: 3.5em;
+  color: #0D1E2D;
+  margin-bottom: 20px;
+}
+
+.contact-text-contact p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: #555;
+  max-width: 500px;
+}
+
+
+.contact-form-wrapper {
+  margin-top: 60px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #0D1E2D;
+  font-weight: 600;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 22px;
+  border: none;
+  border-radius: 6px;
+  background-color: #EAE6DE;
+  font-size: 1em;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row input {
+  width: 100%;
+}
+
+.btn-submit {
+  background-color: #0D1E2D;
+  color: #E6D2B3;
+  padding: 14px 42px;
+  font-size: 1.05em;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.contact-image {
+  flex: 0.9;            /* Proporcja szerokości zdjęcia do formularza */
+  display: flex;        /* Wymusza rozciągnięcie zdjęcia */
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;         /* Wypełnia całą dostępną wysokość kontenera */
+  object-fit: cover;    /* Kadruje zdjęcie bez zniekształceń proporcji */
+  border-radius: 30px;  /* Eleganckie zaokrąglenie (jak ekran telefonu) */
+  border: 4px solid #E6D2B3; /* Kremowa ramka pasująca do motywu MGL */
+  box-shadow: 0 15px 30px rgba(13, 30, 45, 0.15); /* Miękki, nowoczesny cień */
+}
+
+
+/* --- ZAKŁADKI FORMULARZY (TABS) --- */
+.form-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #EAE6DE;
+  padding-bottom: 10px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: #777;
+  font-family: inherit;
+  font-size: 1.1em;
+  font-weight: 700;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 5px 5px 0 0;
+}
+
+.tab-btn:hover {
+  color: #0D1E2D;
+}
+
+/* Aktywna zakładka */
+.tab-btn.active {
+  color: #0D1E2D;
+  background-color: #E6D2B3;
+}
+
+/* Ukrywanie/Pokazywanie formularzy */
+.contact-form {
+  display: none;
+}
+
+.contact-form.active-form {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Prosta animacja pojawiania się formularza */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Stylizacja dla listy rozwijanej (Select) dopasowana do inputów */
+form select {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 22px;
+  border: none;
+  border-radius: 6px;
+  background-color: #EAE6DE;
+  font-size: 1em;
+  font-family: inherit;
+  color: #0D1E2D;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%230D1E2D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 15px;
+  cursor: pointer;
+}
+
+
+
+/* O NAS */
+
+.about-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+
+    padding: 120px 8%;
+    background-color: #F4F1EA;
+
+    min-height: 100vh;
+}
+
+.about-page-text {
+    flex: 1;
+    max-width: 650px;
+}
+
+.about-label {
+    display: inline-block;
+    color: #8B7355;
+    font-size: 0.9em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-page-text h1 {
+    font-size: 4em;
+    line-height: 1.1;
+    color: #0D1E2D;
+    margin-bottom: 35px;
+}
+
+.about-main-text {
+    font-size: 1.25em;
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.about-page-text p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.about-page-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-page-image img {
+    width: 100%;
+    max-width: 600px;
+    height: 750px;
+
+    object-fit: cover;
+
+    border-radius: 40px;
+    border: 2px solid #E6D2B3;
+
+    box-shadow: 0 15px 40px rgba(13, 30, 45, 0.15);
+}
+
+
+
+/* USLUGI */
+
+.services-page-wrapper {
+    background-color: #F4F1EA;
+    padding: 100px 20px;
+}
+
+/* Wstęp do sekcji usług */
+.services-page-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 80px auto;
+}
+
+.services-page-intro h2 {
+    color: #0D1E2D;
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.services-page-intro h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #E6D2B3;
+    margin: 20px auto 0;
+}
+
+.services-page-intro p {
+    color: #555;
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+/* Kontener główny dla układu wierszowego */
+.detailed-services-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 60px; /* Odstępy między poszczególnymi usługami */
+}
+
+/* Pojedynczy wiersz (karta usługi w poziomie) */
+.service-row {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(13, 30, 45, 0.08);
+    gap: 50px;
+    padding: 40px;
+    transition: transform 0.3s ease;
+}
+
+.service-row:hover {
+    transform: translateY(-5px);
+}
+
+/* Odwrócenie co drugiego wiersza (obrazek po prawej) */
+.reverse-row {
+    flex-direction: row-reverse;
+}
+
+/* Zdjęcie w wierszu */
+.service-row-image {
+    flex: 1;
+    min-width: 300px;
+    height: 450px;
+}
+
+.service-row-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #E6D2B3;
+}
+
+/* Tekst w wierszu */
+.service-row-text {
+    flex: 1;
+    padding: 20px;
+}
+
+.service-label {
+    display: inline-block;
+    color: #8B7355;
+    font-size: 0.9em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.service-row-text h2 {
+    color: #0D1E2D;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.service-row-text p {
+    color: #444;
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Lista cech/korzyści dla danej usługi */
+.service-features {
+    list-style: none;
+    margin-bottom: 35px;
+}
+
+.service-features li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    color: #333;
+    font-size: 1.05em;
+    line-height: 1.4;
+}
+
+.service-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #0D1E2D; /* Granatowy ptaszek */
+    font-weight: bold;
+    font-size: 1.2em;
+    background-color: #E6D2B3; /* Na kremowym kółku */
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+/* Dolny pasek Call To Action */
+/* --- OPCJA 2: Pływający box CTA --- */
+.services-cta-banner {
+    background-color: #F4F1EA; /* Tło zlewające się z resztą strony */
+    padding: 0 20px 80px 20px; /* 80px odstępu od footera! */
+}
+
+.cta-floating-box {
+    background-color: #0D1E2D;
+    color: #E6D2B3;
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(13, 30, 45, 0.15); /* Delikatny cień */
+}
+
+.cta-floating-box h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.cta-floating-box p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #FFFFFF;
+}
+
+.btn-cta-dark {
+    background-color: #E6D2B3;
+    color: #0D1E2D;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 1em 2.5em;
+    border: 2px solid #E6D2B3;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cta-dark:hover {
+    background-color: transparent;
+    color: #E6D2B3;
+}
+
+
+
+
+
+
+
+
+/* RESPONSYWNOŚĆ */
+
+/* --- TABLETY I MNIEJSZE LAPTOPY (do 1024px) --- */
+@media (max-width: 1024px) {
+    .about-content {
+        padding: 40px;
+    }
+    .about-image {
+        height: 400px; /* Zmniejszamy wysokość obrazka na tabletach */
+    }
+    .contact-container {
+        gap: 60px; /* Mniejszy odstęp między tekstem a formularzem */
+    }
+    .hero-text h1 {
+        font-size: 3em;
+    }
+}
+
+/* --- SMARTFONY I MAŁE TABLETY (do 768px) --- */
+@media (max-width: 768px) {
+    /* Nawigacja */
+    .nav-links {
+        display: none; /* Ukrywamy główne menu - gotowe pod JS dla hamburgera */
+    }
+    .hamburger {
+        display: block; /* Pokazujemy ikonę hamburgera */
+    }
+    .navbar {
+        padding: 1em;
+    }
+
+    /* Hero */
+    .hero {
+        margin-top: 100px;
+    }
+    .hero-text h1 {
+        font-size: 2.2em;
+    }
+    .hero-text p {
+        font-size: 1.1em;
+    }
+    .btn {
+        padding: 0.8em 2em;
+        font-size: 1.1em;
+    }
+
+    /* Sekcja "About our brand" */
+    .about-section {
+        flex-direction: column; /* Obrazek i tekst wskakują jedno pod drugie */
+    }
+    .about-image {
+        width: 100%;
+        height: auto; /* Pozwala obrazkowi naturalnie się skalować */
+        padding: 20px 20px 0 20px;
+    }
+    .about-content {
+        padding: 40px 20px;
+        text-align: center; /* Wyśrodkowanie tekstu na telefonie wygląda lepiej */
+    }
+
+    /* Sekcja "Contact Us" (na stronie głównej) */
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .contact-text {
+        max-width: 100%;
+        text-align: center;
+    }
+    .form-row {
+        flex-direction: column; /* Pola First Name i Last Name jedno pod drugim */
+        gap: 0;
+    }
+    .form-row input {
+        width: 100%; /* Pola zajmują pełną szerokość */
+    }
+
+    /* Stopka (Footer) */
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center; /* Wyśrodkowanie stopki na telefonach */
+    }
+    .footer-brand h3, .footer-location h3, .footer-contact h3 {
+        margin-bottom: 10px;
+    }
+}
+
+/* --- BARDZO MAŁE EKRANY (do 480px) --- */
+@media (max-width: 480px) {
+    .ourservices h1 {
+        font-size: 2.2em;
+    }
+    
+    /* Karty usług rozciągnięte na pełną szerokość telefonu */
+    .services {
+        gap: 20px;
+    }
+    .bservice, .iservice, .aservice {
+        min-width: 100%; 
+        padding: 30px 20px;
+    }
+
+    .contact-section {
+        padding: 60px 15px;
+    }
+}
+
+
+
+
+
+
+/* --- TABLETY I MNIEJSZE LAPTOPY (do 1024px) --- */
+@media (max-width: 1024px) {
+    /* O nas */
+    .about-page {
+        gap: 40px;
+        padding: 80px 5%; /* Mniejsze marginesy boczne */
+    }
+    .about-page-text h1 {
+        font-size: 3em;
+    }
+    .about-page-image img {
+        height: 500px; /* Nieco niższe zdjęcie */
+    }
+    
+    /* Usługi */
+    .service-row {
+        gap: 30px;
+        padding: 30px;
+    }
+    .service-row-image {
+        min-width: 250px;
+        height: 350px;
+    }
+    .service-row-text h2 {
+        font-size: 2em;
+    }
+}
+
+/* --- SMARTFONY I MAŁE TABLETY (do 768px) --- */
+@media (max-width: 768px) {
+    /* O nas */
+    .about-page {
+        flex-direction: column; /* Tekst i zdjęcie jedno pod drugim */
+        text-align: center;
+        padding: 60px 5%;
+    }
+    .about-page-text h1 {
+        font-size: 2.5em;
+    }
+    .about-page-image {
+        width: 100%;
+    }
+    .about-page-image img {
+        height: auto;
+        max-height: 450px;
+    }
+
+    /* Usługi */
+    .services-page-intro {
+        margin-bottom: 40px;
+        padding: 0 15px;
+    }
+    .services-page-intro h2 {
+        font-size: 2.5em;
+    }
+    
+    /* Naprawiamy układ kart usług - wyłączamy reverse-row na telefonach */
+    .service-row, 
+    .service-row.reverse-row {
+        flex-direction: column; /* Zdjęcie na górze, tekst na dole */
+        gap: 20px;
+        padding: 25px;
+    }
+    
+    .service-row-image {
+        width: 100%;
+        height: 300px;
+    }
+    
+    .service-row-text {
+        padding: 10px 0;
+    }
+    
+    .service-features li {
+        text-align: left; /* Zostawiamy listę wyjustowaną do lewej dla czytelności */
+    }
+    
+    /* Pływający baner CTA na dole usług */
+    .cta-floating-box {
+        padding: 40px 20px;
+    }
+    .cta-floating-box h2 {
+        font-size: 2em;
+    }
+}
+
+/* --- BARDZO MAŁE EKRANY (do 480px) --- */
+@media (max-width: 480px) {
+    .about-page-text h1 {
+        font-size: 2em;
+    }
+    .about-main-text {
+        font-size: 1.1em;
+    }
+    
+    .services-page-intro h2 {
+        font-size: 2em;
+    }
+    .service-row-text h2 {
+        font-size: 1.8em;
+    }
+    .service-row-image {
+        height: 250px;
+    }
+    
+    .btn-cta-dark {
+        width: 100%; /* Przycisk rozciągnięty na całą szerokość dla wygody klikania palcem */
+        padding: 1em 1em;
+    }
+}
+
+
+
+
+
+
+
+/* =========================================
+   MEDIA QUERIES - KONTAKT (kontakt.html)
+   ========================================= */
+
+/* --- TABLETY I MNIEJSZE LAPTOPY (do 1024px) --- */
+@media (max-width: 1024px) {
+    .contact-container {
+        flex-direction: column; /* Na tabletach wrzucamy formularz nad zdjęcie */
+        gap: 40px;
+        padding: 40px 5%;
+    }
+    
+    .contact-left, 
+    .contact-image {
+        width: 100%; /* Obie sekcje na pełną szerokość */
+    }
+    
+    .contact-image img {
+        height: 300px; /* Zdjęcie staje się poziomym banerem na dole */
+        object-fit: cover;
+    }
+}
+
+/* --- SMARTFONY (do 768px) --- */
+@media (max-width: 768px) {
+    /* 1. UKRYWAMY ZDJĘCIE - optymalizacja pod telefony */
+    .contact-image {
+        display: none; 
+    }
+    
+    .contact-container {
+        padding: 30px 15px;
+    }
+
+    .contact-text-contact h2 {
+        font-size: 2.5em;
+    }
+    
+    /* 2. UKŁADAMY POLA FORMULARZA JEDNO POD DRUGIM */
+    .form-row {
+        flex-direction: column; /* Pola np. First Name i Last Name przestają być obok siebie */
+        gap: 0; /* Resetujemy odstęp boczny, bo teraz są jedno pod drugim */
+    }
+    
+    /* Dodatkowy margines dolny dla pierwszego pola w rzędzie, żeby nie sklejało się z drugim */
+    .form-row input:first-child,
+    .form-row > div:first-child {
+        margin-bottom: 15px;
+    }
+    
+    /* Przyciski zakładek (General Inquiry / Get a Quote) */
+    .form-tabs {
+        flex-direction: column; /* Zakładki na małym ekranie jedna pod drugą */
+        gap: 10px;
+    }
+    
+    .tab-btn {
+        width: 100%;
+        border-radius: 5px; /* Usuwamy zaokrąglenia typowe dla układu w jednym rzędzie */
+    }
+    
+    /* Przycisk wysyłania rozciągnięty na całą szerokość - łatwiej kliknąć kciukiem */
+    .btn-submit {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1em;
+    }
+}
+
+/* --- BARDZO MAŁE EKRANY (do 480px) --- */
+@media (max-width: 480px) {
+    .contact-text-contact h2 {
+        font-size: 2em;
+    }
+    .contact-text-contact p {
+        font-size: 0.9em;
+    }
+}

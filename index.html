@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGL Workshop</title>
+    <link rel="icon" type="image/png" href="logo.png"/>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <div class="homegora">
+    <header>
+    <nav class="navbar">
+      <div class="logo">
+            <span class="logo-icon"><img src="logo.png" alt="logo-mgl"></span>
+            <span class="logo-text"><a href="index.html">MGL WORKSHOP</a></span>
+      </div>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        ☰
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="onas.html">About</a></li>  
+        <li><a href="uslugi.html">Services</a></li> 
+        <li><a href="kontakt.html">Contact</a></li>
+        <li><button onclick="location.href='kontakt.html#quote'" type="button">Get a Quote</button></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="onas.html" onclick="closeMenu()">About</a></li>
+        <li><a href="uslugi.html" onclick="closeMenu()">Services</a></li>
+        <li><a href="kontakt.html#quote" onclick="closeMenu()">Get a Quote</a></li> <!-- PRZYCISK NA TELEFON -->
+        <li><a href="kontakt.html" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Quality Carpentry & Construction</h1>
+      <p>Reliable craftsmanship for homes and businesses across the UK</p>
+      <button onclick="location.href='kontakt.html#quote'" type="button" class="btn">Get a Quote</button>
+    </div>
+  </section>
+  </div>
+
+  <main>
+    <section class="ourservices">
+      <h1>Our services</h1>
+
+      <div class="services">
+        <div class="bservice">
+          <h2>Basic Service</h2>
+          <p>Describe important details like price, value, length of service, and why it’s unique. Or use these sections to showcase different key values of your products or services.</p>
+          <a href="uslugi.html">Learn more</a>
+        </div>
+
+        <div class="iservice">
+          <h2>Intermediate Service</h2>
+          <p>Describe important details like price, value, length of service, and why it’s unique. Or use these sections to showcase different key values of your products or services.</p>
+          <a href="uslugi.html">Learn more</a>
+        </div>
+
+        <div class="aservice">
+          <h2>Advanced Service</h2>
+          <p>Describe important details like price, value, length of service, and why it’s unique. Or use these sections to showcase different key values of your products or services.</p>
+          <a href="uslugi.html">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-image">
+            <img src="piła.jpg" alt="Workshop interior">
+        </div>
+        <div class="about-content">
+            <h2>About our brand</h2>
+            <p class="about-intro">Tell people about who you are, your origin, your process, or your inspirations. You've got this.</p>
+            <p class="about-detail">Don't worry about sounding professional. There are over 1.5 billion websites out there, but your story is what's going to separate this one from the rest. We focus on quality, durability and aesthetics.</p>
+            <a href="onas.html" class="btn-secondary">Learn more</a>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-text">
+                <h2>Contact Us</h2>
+                <p>Interested in working together? <br>Fill out some info and we will be in touch shortly.</p>
+            </div>
+            
+            <div class="contact-form-wrapper">
+                <form action="#" method="POST">
+                    <label for="name">Name</label>
+                    <div class="form-row">
+                        <input type="text" id="name" name="firstname" placeholder="First Name" required>
+                        <input type="text" name="lastname" placeholder="Last Name" required>
+                    </div>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="email@example.com" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+                    <button type="submit" class="btn-submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><a href="index.html">MGL Workshop</a></h3>
+                <p>Carpentry & Construction</p>
+                <span class="made-by">Made with Passion</span>
+            </div>
+            
+            <div class="footer-location">
+                <h3>Location</h3>
+                <p>14 Buckenhoe Road</p>
+                <p>Saffron Walden</p>
+                <p>Essex CB10 2DE</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h3><a href="kontakt.html#general">Contact</a></h3>
+                <p><a href="mailto:mglcarpentry@gmail.com">mglcarpentry@gmail.com</a></p>
+                <p>07809 884864</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

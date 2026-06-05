@@ -1,0 +1,31 @@
+@media (max-width: 1000px) {
+
+    .about-page {
+        flex-direction: column;
+        padding: 80px 30px;
+        gap: 50px;
+    }
+
+    .about-page-text h1 {
+        font-size: 3em;
+    }
+
+    .about-page-image img {
+        height: 500px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .about-page-text h1 {
+        font-size: 2.3em;
+    }
+
+    .about-main-text {
+        font-size: 1.1em;
+    }
+
+    .about-page-image img {
+        height: 400px;
+    }
+}

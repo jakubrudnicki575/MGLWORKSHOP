@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGL Workshop</title>
+    <link rel="icon" type="image/png" href="logo.png"/>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+      <div class="homegora-inna">
+    <header>
+    <nav class="navbar">
+      <div class="logo">
+            <span class="logo-icon"><img src="logo.png" alt="logo-mgl"></span>
+            <span class="logo-text"><a href="index.html">MGL WORKSHOP</a></span>
+      </div>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        ☰
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="onas.html">About</a></li>  
+        <li><a href="uslugi.html">Services</a></li> 
+        <li><a href="kontakt.html">Contact</a></li>
+        <li><button onclick="location.href='kontakt.html#quote'" type="button">Get a Quote</button></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="onas.html" onclick="closeMenu()">About</a></li>
+        <li><a href="uslugi.html" onclick="closeMenu()">Services</a></li>
+        <li><a href="kontakt.html#quote" onclick="closeMenu()">Get a Quote</a></li> <!-- PRZYCISK NA TELEFON -->
+        <li><a href="kontakt.html" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  </div>
+
+
+  <main>
+
+    <section class="about-page">
+        
+        <div class="about-page-text">
+            <span class="about-label">ABOUT MGL WORKSHOP</span>
+
+            <h1>Built on Craftsmanship, Precision & Trust</h1>
+
+            <p class="about-main-text">
+                At MGL Workshop, we specialize in high-quality carpentry and construction services tailored to homes and businesses across the UK. 
+                Our work combines modern solutions with traditional craftsmanship to deliver durable and visually refined results.
+            </p>
+
+            <p>
+                From bespoke woodwork and renovations to complete construction support, we focus on attention to detail, reliability, and clear communication throughout every project.
+            </p>
+
+            <p>
+                We believe great workmanship speaks for itself — and every project we complete is built to last.
+            </p>
+
+            <a href="kontakt.html#general" class="btn-secondary">Get in touch</a>
+        </div>
+
+        <div class="about-page-image">
+            <img src="aboutimage.png" alt="MGL Workshop">
+        </div>
+
+    </section>
+
+</main>
+
+
+
+  <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><a href="index.html">MGL Workshop</a></h3>
+                <p>Carpentry & Construction</p>
+                <span class="made-by">Made with Passion</span>
+            </div>
+            
+            <div class="footer-location">
+                <h3>Location</h3>
+                <p>14 Buckenhoe Road</p>
+                <p>Saffron Walden</p>
+                <p>Essex CB10 2DE</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h3><a href="kontakt.html#general">Contact</a></h3>
+                <p><a href="mailto:mglcarpentry@gmail.com">mglcarpentry@gmail.com</a></p>
+                <p>07809 884864</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

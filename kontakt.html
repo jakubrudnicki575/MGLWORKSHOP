@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGL Workshop</title>
+    <link rel="icon" type="image/png" href="logo.png"/>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+      <div class="homegora-inna">
+    <header>
+    <nav class="navbar">
+      <div class="logo">
+            <span class="logo-icon"><img src="logo.png" alt="logo-mgl"></span>
+            <span class="logo-text"><a href="index.html">MGL WORKSHOP</a></span>
+      </div>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        ☰
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="onas.html">About</a></li>  
+        <li><a href="uslugi.html">Services</a></li> 
+        <li><a href="kontakt.html">Contact</a></li>
+        <li><button onclick="location.href='kontakt.html#quote'" type="button">Get a Quote</button></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="onas.html" onclick="closeMenu()">About</a></li>
+        <li><a href="uslugi.html" onclick="closeMenu()">Services</a></li>
+        <li><a href="kontakt.html#quote" onclick="closeMenu()">Get a Quote</a></li> <!-- PRZYCISK NA TELEFON -->
+        <li><a href="kontakt.html" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  </div>
+
+
+  <main>
+    <section class="contact-section-contact">
+  <div class="contact-container">
+
+    <!-- LEWA STRONA -->
+    <div class="contact-left">
+      <div class="contact-text-contact">
+        <h2>Contact Us</h2>
+        <p>
+          Interested in working together?<br>
+          Fill out some info and we will be in touch shortly.
+        </p>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <!-- ZAKŁADKI DO PRZEŁĄCZANIA -->
+        <div class="form-tabs">
+          <button type="button" class="tab-btn active" onclick="switchForm('general', this)">General Inquiry</button>
+          <button type="button" class="tab-btn" onclick="switchForm('quote', this)">Get a Quote</button>
+        </div>
+
+        <!-- FORMULARZ 1: Zwykłe zapytanie (Domyślny) -->
+        <form id="general-form" action="#" method="POST" class="contact-form active-form">
+          <label>Name</label>
+          <div class="form-row">
+            <input type="text" name="firstname" placeholder="First Name" required>
+            <input type="text" name="lastname" placeholder="Last Name" required>
+          </div>
+
+          <label>Email</label>
+          <input type="email" name="email" placeholder="email@example.com" required>
+
+          <label>Message</label>
+          <textarea name="message" id="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+
+        <!-- FORMULARZ 2: Prośba o wycenę (Ukryty na start) -->
+        <form id="quote-form" action="#" method="POST" class="contact-form">
+          <label>Name</label>
+          <div class="form-row">
+            <input type="text" name="firstname" placeholder="First Name" required>
+            <input type="text" name="lastname" placeholder="Last Name" required>
+          </div>
+
+          <div class="form-row">
+            <div style="width: 100%;">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="email@example.com" required>
+            </div>
+            <div style="width: 100%;">
+              <label>Phone Number</label>
+              <input type="tel" name="phone" placeholder="e.g. 07809 123456" required>
+            </div>
+          </div>
+
+          <label>Service Required</label>
+          <select name="project_type" required>
+            <option value="" disabled selected>Select service type...</option>
+            <option value="general-carpentry">General Carpentry & Repairs</option>
+            <option value="custom-joinery">Custom Joinery & Fit-Outs</option>
+            <option value="full-construction">Full-Scale Construction</option>
+            <option value="other">Other Project</option>
+          </select>
+
+          <label>Project Details & Dimensions</label>
+          <textarea name="message" id="message" rows="5" placeholder="Please describe your project, approximate dimensions, and timing..." required></textarea>
+
+          <button type="submit" class="btn-submit">Submit Quote Request</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- PRAWA STRONA -->
+    <div class="contact-image">
+      <img src="contact.jpg" alt="Contact image">
+    </div>
+
+  </div>
+</section>
+  </main>
+
+
+
+  <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><a href="index.html">MGL Workshop</a></h3>
+                <p>Carpentry & Construction</p>
+                <span class="made-by">Made with Passion</span>
+            </div>
+            
+            <div class="footer-location">
+                <h3>Location</h3>
+                <p>14 Buckenhoe Road</p>
+                <p>Saffron Walden</p>
+                <p>Essex CB10 2DE</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h3><a href="kontakt.html#general">Contact</a></h3>
+                <p><a href="mailto:mglcarpentry@gmail.com">mglcarpentry@gmail.com</a></p>
+                <p>07809 884864</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
